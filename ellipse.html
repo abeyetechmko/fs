@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCone Mapper — Ellipse Interaction</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="header__title">BlueCone Mapper</h1>
+      <div class="header__actions">
+        <a href="how-it-works.html" class="btn btn--outline">How it Works</a>
+        <div class="eye-toggle" role="group" aria-label="Eye selection">
+          <button type="button" id="eye-left" class="eye-toggle__option">Left Eye</button>
+          <button type="button" id="eye-right" class="eye-toggle__option">Right Eye</button>
+        </div>
+        <button type="button" id="btn-save" class="btn btn--save">Save Current Settings</button>
+        <a href="dashboard.html" class="btn btn--outline">View Saved</a>
+        <!--<a href="questionnaire.html" class="btn btn--outline">Questionnaire</a>-->
+        <button type="button" id="btn-layout" class="btn btn--outline">Change Layout</button>
+      </div>
+    </header>
+
+    <!-- Ellipse canvas: white background per ux_ui -->
+    <div id="ellipse-canvas-wrap" class="ellipse-canvas" style="width: 100%; min-height: 480px; max-width: 800px; margin: 0 auto 24px;">
+      <div id="ellipse" class="ellipse-canvas__shape" aria-label="Interactive ellipse"></div>
+    </div>
+
+    <!-- Current parameters -->
+    <div class="card" style="max-width: 800px; margin: 0 auto;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
+        <h2 style="margin: 0;">Current Parameters</h2>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <kbd class="kbd" data-key="+">+</kbd>
+          <kbd class="kbd" data-key="-">−</kbd>
+          <kbd class="kbd" data-key="ArrowUp">↑</kbd>
+          <kbd class="kbd" data-key="ArrowDown">↓</kbd>
+          <kbd class="kbd" data-key="ArrowLeft">←</kbd>
+          <kbd class="kbd" data-key="ArrowRight">→</kbd>
+        </div>
+      </div>
+      <div class="params-grid">
+        <div class="params-grid__item">
+          <div class="params-grid__label">Size (px)</div>
+          <div class="params-grid__value" id="param-size">—</div>
+        </div>
+        <div class="params-grid__item">
+          <div class="params-grid__label">Ellipticity</div>
+          <div class="params-grid__value" id="param-ellipticity">—</div>
+        </div>
+        <div class="params-grid__item">
+          <div class="params-grid__label">Rotation</div>
+          <div class="params-grid__value" id="param-rotation">—</div>
+        </div>
+        <!--
+        <div class="params-grid__item">
+          <div class="params-grid__label">Eye</div>
+          <div class="params-grid__value" id="param-eye">—</div>
+        </div>
+        -->
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/ellipse.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "bluecone-mapper",
+  "version": "1.0.0",
+  "description": "Static web app for ellipse interaction — BlueCone Mapper",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

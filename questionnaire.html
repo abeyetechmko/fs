@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCone Mapper — Questionnaire</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page" style="max-width: 480px; margin: 0 auto;">
+    <h1>Feedback</h1>
+    <p style="color: var(--muted-foreground);">Your answers are stored locally on your device.</p>
+    <form id="questionnaire-form" class="card">
+      <div class="form-group">
+        <label for="usability">How would you rate the usability?</label>
+        <select id="usability" name="usability">
+          <option value="">— Select —</option>
+          <option value="1">1 — Very difficult</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5 — Very easy</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="difficulty">Perceived difficulty of the task?</label>
+        <select id="difficulty" name="difficulty">
+          <option value="">— Select —</option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="clarity">Were the instructions clear?</label>
+        <select id="clarity" name="clarity">
+          <option value="">— Select —</option>
+          <option value="yes">Yes</option>
+          <option value="partially">Partially</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="comments">Additional comments (optional)</label>
+        <textarea id="comments" name="comments" rows="4"></textarea>
+      </div>
+      <p id="questionnaire-feedback" class="toast toast--success" hidden style="position: static; margin-bottom: 1rem;"></p>
+      <button type="submit" class="btn btn--primary">Submit</button>
+    </form>
+    <div class="nav-links">
+      <a href="ellipse.html" class="btn btn--outline">Back to Ellipse</a>
+      <a href="dashboard.html" class="btn btn--outline">View Saved</a>
+    </div>
+  </div>
+  <script type="module" src="js/questionnaire.js"></script>
+</body>
+</html>

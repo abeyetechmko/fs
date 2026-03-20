@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCone Mapper — Saved Parameters</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="header__title">Saved Parameters</h1>
+      <div class="header__actions">
+        <button type="button" id="btn-clear-all" class="btn btn--destructive">Clear All Data</button>
+        <a href="ellipse.html" class="btn btn--primary">Back to Interaction</a>
+      </div>
+    </header>
+
+    <div id="dashboard-stats" class="stats-grid">
+      <div class="stats-card">
+        <div class="stats-card__label">Total Saves</div>
+        <div class="stats-card__value" id="stat-total">0</div>
+      </div>
+      <div class="stats-card">
+        <div class="stats-card__label">Left Eye</div>
+        <div class="stats-card__value" id="stat-left">0</div>
+      </div>
+      <div class="stats-card">
+        <div class="stats-card__label">Right Eye</div>
+        <div class="stats-card__value" id="stat-right">0</div>
+      </div>
+    </div>
+
+    <section class="card" id="dashboard-superimposed" style="margin-bottom: 24px;">
+      <h2 style="margin: 0 0 1rem 0;">Superimposed Ellipses</h2>
+      <div class="superimposed">
+        <div class="superimposed__panel">
+          <h3 class="superimposed__title">Left Eye</h3>
+          <svg id="superimposed-left" class="superimposed__svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+        <div class="superimposed__panel">
+          <h3 class="superimposed__title">Right Eye</h3>
+          <svg id="superimposed-right" class="superimposed__svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="dashboard-charts">
+      <h2 style="margin: 0 0 1rem 0;">Compare results</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+        <div class="chart-container">
+          <h3 class="chart-container__title">
+            <span style="font-size: 1.25em;">Ellipticity</span>
+          </h3>
+          <div id="chart-ellipticity"></div>
+        </div>
+        <div class="chart-container">
+          <h3 class="chart-container__title">
+            <span style="font-size: 1.25em;">Rotation (°)</span>
+          </h3>
+          <div id="chart-rotation"></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="dashboard-empty" class="empty-state" style="display: none;">
+      <p class="empty-state__title">No saved parameters yet</p>
+      <p class="empty-state__text">Go to the interaction page to create and save ellipse parameters.</p>
+      <a href="ellipse.html" class="btn btn--primary">Go to Ellipse</a>
+    </div>
+  </div>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

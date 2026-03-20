@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCone Mapper — How It Works</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page page--centered">
+    <div class="card" style="max-width: 32rem;">
+      <h1 style="text-align: center; margin-bottom: 1rem;">How It Works</h1>
+
+      
+      <p style="color: var(--muted-foreground); margin-bottom: 2rem;">
+        Setup your foveascope to see your maxwell spot.
+      </p>
+
+      <div style="display: flex; justify-content: center; margin-bottom: 1.5rem;">
+        <img src="images/setup_fs.png" alt="Foveascope setup" style="max-width: 100%; height: auto; border-radius: var(--radius-lg);" />
+      </div>
+
+      
+      <p style="color: var(--muted-foreground); margin-bottom: 2rem;">
+        What should I see?
+      </p>
+  
+      <div style="display: flex; justify-content: center; margin-bottom: 1.5rem;">
+        <img src="images/maxwell_spot_2.gif" alt="Maxwell spot" style="max-width: 100%; height: auto; border-radius: var(--radius-lg);" />
+      </div>
+
+      <p style="color: var(--muted-foreground); margin-bottom: 2rem;">
+        Superimpose the observed dark spot with the ellipse projected on screen. Use your keyboard to change the shape of the ellipse to match your maxwell spot.
+      </p>
+
+      <p style="color: var(--foreground); font-weight: 500; margin-bottom: 0.5rem;">Keyboard controls</p>
+      <ul style="list-style: none; padding: 0; margin: 0 0 2rem 0;">
+        <li style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem; background: var(--background); border-radius: var(--radius-xl); border: 1px solid var(--border); margin-bottom: 0.5rem;">
+          <span>
+            <kbd class="kbd">+</kbd>
+            <kbd class="kbd" style="margin-left: 0.25em;">−</kbd>
+          </span>
+          <span>Increase / Decrease ellipse size</span>
+        </li>
+        <li style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem; background: var(--background); border-radius: var(--radius-xl); border: 1px solid var(--border); margin-bottom: 0.5rem;">
+          <span>
+            <kbd class="kbd">↑</kbd>
+            <kbd class="kbd" style="margin-left: 0.25em;">↓</kbd>
+          </span>
+
+          <span>Increase / Decrease ellipticity</span>
+        </li>
+        <li style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem; background: var(--background); border-radius: var(--radius-xl); border: 1px solid var(--border); margin-bottom: 0.5rem;">
+          <span>
+            <kbd class="kbd">→</kbd>
+            <kbd class="kbd" style="margin-left: 0.25em;">←</kbd>
+          </span>
+
+          <span>Rotate ellipse clockwise/counterclockwise</span>
+        </li>
+      </ul>
+
+      <p style="text-align: center; color: var(--muted-foreground); font-size: 0.9375rem; margin-bottom: 1.5rem;">
+        Press <strong>Save Current Settings</strong> when you are done. Repeat for the other eye. You can save multiple settings for each eye. Press <strong>View Saved</strong> to compare your results side by side.
+      </p>
+      <div style="display: flex; justify-content: center;">
+        <a href="ellipse.html" class="btn btn--primary btn--pill">Let's Start</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
