@@ -346,6 +346,13 @@ h3, h4 {
   margin: 0;
 }
 
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .header__actions {
   display: flex;
   align-items: center;

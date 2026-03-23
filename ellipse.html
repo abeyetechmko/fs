@@ -9,15 +9,17 @@
 <body>
   <div class="page">
     <header class="header">
-      <h1 class="header__title">BlueCone Mapper</h1>
-      <div class="header__actions">
+      <div class="header__brand">
+        <h1 class="header__title">BlueCone Mapper</h1>
         <a href="how-it-works.html" class="btn btn--outline">How it Works</a>
+      </div>
+      <div class="header__actions">
         <div class="eye-toggle" role="group" aria-label="Eye selection">
           <button type="button" id="eye-left" class="eye-toggle__option">Left Eye</button>
           <button type="button" id="eye-right" class="eye-toggle__option">Right Eye</button>
         </div>
         <button type="button" id="btn-save" class="btn btn--save">Save Current Settings</button>
-        <a href="dashboard.html" class="btn btn--outline">View Saved</a>
+        <a href="dashboard.html" class="btn btn--outline">Compare Results</a>
         <!--<a href="questionnaire.html" class="btn btn--outline">Questionnaire</a>-->
         <button type="button" id="btn-layout" class="btn btn--outline">Change Layout</button>
       </div>
@@ -41,6 +43,7 @@
           <kbd class="kbd" data-key="ArrowRight">→</kbd>
         </div>
       </div>
+
       <div class="params-grid">
         <div class="params-grid__item">
           <div class="params-grid__label">Size (px)</div>

@@ -9,7 +9,7 @@ import { loadData, saveData, saveEye, saveTest, type EllipseTest } from "./stora
 const SIZE_MIN = 2;
 const SIZE_MAX = 400;
 const ELLIP_MIN = 1;
-const ELLIP_MAX = 3;
+const ELLIP_MAX = 6;
 const ROTATION_MIN = 0;
 const ROTATION_MAX = 180;
 const SIZE_STEP = 1;
